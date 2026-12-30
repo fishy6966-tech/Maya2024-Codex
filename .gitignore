@@ -1,0 +1,11 @@
+/history/
+/backup/
+/routine.json
+/reasoning.json
+/sidebar.json
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+/gateways.json
